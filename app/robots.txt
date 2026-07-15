@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kamalesh-g.vercel.app/sitemap.xml
